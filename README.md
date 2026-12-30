@@ -8,11 +8,9 @@ Check their terms of use before you use it, and keep your request rate reasonabl
 ## Installation
 
 Requires PHP 8.3 or later, and any [PSR-18](https://packagist.org/providers/psr/http-client-implementation) HTTP client.
-The package is not on Packagist, so declare its location first:
 
 ```bash
-composer config repositories.senscritique path /path/to/senscritique
-composer require xylis/senscritique-client:@dev guzzlehttp/guzzle
+composer require xylis/senscritique-client guzzlehttp/guzzle
 ```
 
 ## Reading
