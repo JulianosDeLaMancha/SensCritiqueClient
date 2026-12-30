@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace SensCritique\Exception;
+namespace Xylis\SensCritiqueClient\Exception;
 
 class GraphQLException extends SensCritiqueException
 {

@@ -12,7 +12,7 @@ The package is not on Packagist, so declare its location first:
 
 ```bash
 composer config repositories.senscritique path /path/to/senscritique
-composer require xylis/senscritique-sdk:@dev guzzlehttp/guzzle
+composer require xylis/senscritique-client:@dev guzzlehttp/guzzle
 ```
 
 ## Reading
@@ -20,8 +20,8 @@ composer require xylis/senscritique-sdk:@dev guzzlehttp/guzzle
 Public data needs no account.
 
 ```php
-use SensCritique\Enum\{CollectionSort, ProductAction, Universe};
-use SensCritique\SensCritique;
+use Xylis\SensCritiqueClient\Enum\{CollectionSort, ProductAction, Universe};
+use Xylis\SensCritiqueClient\SensCritique;
 
 $sc = new SensCritique();
 
@@ -76,7 +76,7 @@ $sc->products->rate(363185, 9);
 Store `$session->token` (it is a secret) and reuse it until `$session->expiresAt`, instead of logging in every time:
 
 ```php
-use SensCritique\Client;
+use Xylis\SensCritiqueClient\Client;
 
 $sc = new SensCritique(new Client($token));
 ```

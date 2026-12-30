@@ -1,5 +1,5 @@
 {
-    "name": "xylis/senscritique-sdk",
+    "name": "xylis/senscritique-client",
     "description": "Unofficial PHP SDK for the SensCritique GraphQL API",
     "type": "library",
     "license": "MIT",
@@ -18,10 +18,10 @@
         "phpunit/phpunit": "^12.0"
     },
     "autoload": {
-        "psr-4": { "SensCritique\\": "src/" }
+        "psr-4": { "Xylis\\SensCritiqueClient\\": "src/" }
     },
     "autoload-dev": {
-        "psr-4": { "SensCritique\\Tests\\": "tests/" }
+        "psr-4": { "Xylis\\SensCritiqueClient\\Tests\\": "tests/" }
     },
     "scripts": {
         "test": "phpunit --testsuite unit",

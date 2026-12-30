@@ -2,21 +2,21 @@
 
 declare(strict_types=1);
 
-namespace SensCritique\Resource;
+namespace Xylis\SensCritiqueClient\Resource;
 
-use SensCritique\Client;
-use SensCritique\Enum\CollectionSort;
-use SensCritique\Enum\ListSort;
-use SensCritique\Enum\ProductAction;
-use SensCritique\Enum\Universe;
-use SensCritique\Enum\UserReviewSort;
-use SensCritique\Exception\NotFoundException;
-use SensCritique\Model\Product;
-use SensCritique\Model\ProductList;
-use SensCritique\Model\ProductUserInfos;
-use SensCritique\Model\Review;
-use SensCritique\Model\User;
-use SensCritique\Page;
+use Xylis\SensCritiqueClient\Client;
+use Xylis\SensCritiqueClient\Enum\CollectionSort;
+use Xylis\SensCritiqueClient\Enum\ListSort;
+use Xylis\SensCritiqueClient\Enum\ProductAction;
+use Xylis\SensCritiqueClient\Enum\Universe;
+use Xylis\SensCritiqueClient\Enum\UserReviewSort;
+use Xylis\SensCritiqueClient\Exception\NotFoundException;
+use Xylis\SensCritiqueClient\Model\Product;
+use Xylis\SensCritiqueClient\Model\ProductList;
+use Xylis\SensCritiqueClient\Model\ProductUserInfos;
+use Xylis\SensCritiqueClient\Model\Review;
+use Xylis\SensCritiqueClient\Model\User;
+use Xylis\SensCritiqueClient\Page;
 
 final readonly class Users
 {

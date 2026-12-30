@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace SensCritique\Resource;
+namespace Xylis\SensCritiqueClient\Resource;
 
-use SensCritique\Client;
-use SensCritique\Enum\Universe;
-use SensCritique\Exception\NotFoundException;
-use SensCritique\Model\ListItem;
-use SensCritique\Model\Product;
-use SensCritique\Model\ProductList;
-use SensCritique\Page;
+use Xylis\SensCritiqueClient\Client;
+use Xylis\SensCritiqueClient\Enum\Universe;
+use Xylis\SensCritiqueClient\Exception\NotFoundException;
+use Xylis\SensCritiqueClient\Model\ListItem;
+use Xylis\SensCritiqueClient\Model\Product;
+use Xylis\SensCritiqueClient\Model\ProductList;
+use Xylis\SensCritiqueClient\Page;
 
 final readonly class Lists
 {

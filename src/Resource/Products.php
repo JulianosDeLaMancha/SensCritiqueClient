@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace SensCritique\Resource;
+namespace Xylis\SensCritiqueClient\Resource;
 
-use SensCritique\Client;
-use SensCritique\Enum\ProductReviewSort;
-use SensCritique\Enum\ReviewFilter;
-use SensCritique\Enum\SearchSort;
-use SensCritique\Enum\Universe;
-use SensCritique\Exception\NotFoundException;
-use SensCritique\Exception\SensCritiqueException;
-use SensCritique\Model\Product;
-use SensCritique\Model\Review;
-use SensCritique\Page;
+use Xylis\SensCritiqueClient\Client;
+use Xylis\SensCritiqueClient\Enum\ProductReviewSort;
+use Xylis\SensCritiqueClient\Enum\ReviewFilter;
+use Xylis\SensCritiqueClient\Enum\SearchSort;
+use Xylis\SensCritiqueClient\Enum\Universe;
+use Xylis\SensCritiqueClient\Exception\NotFoundException;
+use Xylis\SensCritiqueClient\Exception\SensCritiqueException;
+use Xylis\SensCritiqueClient\Model\Product;
+use Xylis\SensCritiqueClient\Model\Review;
+use Xylis\SensCritiqueClient\Page;
 
 final readonly class Products
 {

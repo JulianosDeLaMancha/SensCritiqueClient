@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace SensCritique;
+namespace Xylis\SensCritiqueClient;
 
-use SensCritique\Model\User;
-use SensCritique\Resource\Lists;
-use SensCritique\Resource\Products;
-use SensCritique\Resource\Reviews;
-use SensCritique\Resource\Users;
+use Xylis\SensCritiqueClient\Model\User;
+use Xylis\SensCritiqueClient\Resource\Lists;
+use Xylis\SensCritiqueClient\Resource\Products;
+use Xylis\SensCritiqueClient\Resource\Reviews;
+use Xylis\SensCritiqueClient\Resource\Users;
 
 final readonly class SensCritique
 {

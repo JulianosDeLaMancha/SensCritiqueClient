@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace SensCritique\Tests;
+namespace Xylis\SensCritiqueClient\Tests;
 
 use GuzzleHttp\Client as HttpClient;
 use GuzzleHttp\Exception\ConnectException;
@@ -13,14 +13,14 @@ use GuzzleHttp\Psr7\Request;
 use GuzzleHttp\Psr7\Response;
 use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\RequestInterface;
-use SensCritique\Client;
-use SensCritique\Enum\Universe;
-use SensCritique\Exception\AuthenticationException;
-use SensCritique\Exception\GraphQLException;
-use SensCritique\Exception\NotFoundException;
-use SensCritique\Exception\SensCritiqueException;
-use SensCritique\Exception\TransportException;
-use SensCritique\SensCritique;
+use Xylis\SensCritiqueClient\Client;
+use Xylis\SensCritiqueClient\Enum\Universe;
+use Xylis\SensCritiqueClient\Exception\AuthenticationException;
+use Xylis\SensCritiqueClient\Exception\GraphQLException;
+use Xylis\SensCritiqueClient\Exception\NotFoundException;
+use Xylis\SensCritiqueClient\Exception\SensCritiqueException;
+use Xylis\SensCritiqueClient\Exception\TransportException;
+use Xylis\SensCritiqueClient\SensCritique;
 
 final class SensCritiqueTest extends TestCase
 {

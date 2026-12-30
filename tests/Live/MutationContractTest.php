@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace SensCritique\Tests\Live;
+namespace Xylis\SensCritiqueClient\Tests\Live;
 
 use GuzzleHttp\Client as HttpClient;
 use GuzzleHttp\Psr7\Utils;
@@ -11,10 +11,10 @@ use PHPUnit\Framework\TestCase;
 use Psr\Http\Client\ClientInterface;
 use Psr\Http\Message\RequestInterface;
 use Psr\Http\Message\ResponseInterface;
-use SensCritique\Client;
-use SensCritique\Enum\Universe;
-use SensCritique\Exception\GraphQLException;
-use SensCritique\SensCritique;
+use Xylis\SensCritiqueClient\Client;
+use Xylis\SensCritiqueClient\Enum\Universe;
+use Xylis\SensCritiqueClient\Exception\GraphQLException;
+use Xylis\SensCritiqueClient\SensCritique;
 
 /**
  * Checks mutations against the real schema without running them: an unknown field is added to each one,

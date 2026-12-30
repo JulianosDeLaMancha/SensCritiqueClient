@@ -2,19 +2,19 @@
 
 declare(strict_types=1);
 
-namespace SensCritique\Tests\Live;
+namespace Xylis\SensCritiqueClient\Tests\Live;
 
 use PHPUnit\Framework\TestCase;
-use SensCritique\Enum\CollectionSort;
-use SensCritique\Enum\ListSort;
-use SensCritique\Enum\ProductAction;
-use SensCritique\Enum\ProductReviewSort;
-use SensCritique\Enum\ReviewFilter;
-use SensCritique\Enum\SearchSort;
-use SensCritique\Enum\Universe;
-use SensCritique\Enum\UserReviewSort;
-use SensCritique\Exception\NotFoundException;
-use SensCritique\SensCritique;
+use Xylis\SensCritiqueClient\Enum\CollectionSort;
+use Xylis\SensCritiqueClient\Enum\ListSort;
+use Xylis\SensCritiqueClient\Enum\ProductAction;
+use Xylis\SensCritiqueClient\Enum\ProductReviewSort;
+use Xylis\SensCritiqueClient\Enum\ReviewFilter;
+use Xylis\SensCritiqueClient\Enum\SearchSort;
+use Xylis\SensCritiqueClient\Enum\Universe;
+use Xylis\SensCritiqueClient\Enum\UserReviewSort;
+use Xylis\SensCritiqueClient\Exception\NotFoundException;
+use Xylis\SensCritiqueClient\SensCritique;
 
 final class ReadTest extends TestCase
 {

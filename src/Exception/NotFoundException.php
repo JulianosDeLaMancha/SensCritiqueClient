@@ -2,6 +2,6 @@
 
 declare(strict_types=1);
 
-namespace SensCritique\Exception;
+namespace Xylis\SensCritiqueClient\Exception;
 
 final class NotFoundException extends SensCritiqueException {}

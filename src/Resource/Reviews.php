@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace SensCritique\Resource;
+namespace Xylis\SensCritiqueClient\Resource;
 
-use SensCritique\Client;
-use SensCritique\Exception\NotFoundException;
-use SensCritique\Model\Review;
+use Xylis\SensCritiqueClient\Client;
+use Xylis\SensCritiqueClient\Exception\NotFoundException;
+use Xylis\SensCritiqueClient\Model\Review;
 
 final readonly class Reviews
 {

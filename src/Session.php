@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace SensCritique;
+namespace Xylis\SensCritiqueClient;
 
-use SensCritique\Model\User;
+use Xylis\SensCritiqueClient\Model\User;
 
 final readonly class Session
 {

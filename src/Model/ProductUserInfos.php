@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace SensCritique\Model;
+namespace Xylis\SensCritiqueClient\Model;
 
 /**
  * What a user did with a product.

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace SensCritique\Enum;
+namespace Xylis\SensCritiqueClient\Enum;
 
 /**
  * Arguments take the name as an argument, but products come back with a numeric id.

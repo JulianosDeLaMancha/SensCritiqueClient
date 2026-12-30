@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace SensCritique\Model;
+namespace Xylis\SensCritiqueClient\Model;
 
 final readonly class ListItem
 {

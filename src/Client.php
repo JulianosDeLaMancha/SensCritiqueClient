@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace SensCritique;
+namespace Xylis\SensCritiqueClient;
 
 use Http\Discovery\Psr17FactoryDiscovery;
 use Http\Discovery\Psr18ClientDiscovery;
@@ -10,8 +10,8 @@ use Psr\Http\Client\ClientExceptionInterface;
 use Psr\Http\Client\ClientInterface;
 use Psr\Http\Message\RequestFactoryInterface;
 use Psr\Http\Message\StreamFactoryInterface;
-use SensCritique\Exception\GraphQLException;
-use SensCritique\Exception\TransportException;
+use Xylis\SensCritiqueClient\Exception\GraphQLException;
+use Xylis\SensCritiqueClient\Exception\TransportException;
 
 final class Client
 {
@@ -46,7 +46,7 @@ final class Client
         $request = $this->requestFactory->createRequest('POST', self::ENDPOINT)
             ->withHeader('Accept', 'application/json')
             ->withHeader('Content-Type', 'application/json')
-            ->withHeader('User-Agent', 'senscritique-php-sdk')
+            ->withHeader('User-Agent', 'xylis-senscritique-client')
             ->withBody($this->streamFactory->createStream(json_encode(
                 ['query' => $query, 'variables' => (object) $variables],
                 \JSON_THROW_ON_ERROR,

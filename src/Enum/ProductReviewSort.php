@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace SensCritique\Enum;
+namespace Xylis\SensCritiqueClient\Enum;
 
 enum ProductReviewSort: string
 {

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace SensCritique\Model;
+namespace Xylis\SensCritiqueClient\Model;
 
-use SensCritique\Enum\Universe;
+use Xylis\SensCritiqueClient\Enum\Universe;
 
 final readonly class Product
 {
