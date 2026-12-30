@@ -1,0 +1,35 @@
+{
+    "name": "xylis/senscritique-sdk",
+    "description": "Unofficial PHP SDK for the SensCritique GraphQL API",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "php-http/discovery": "^1.19",
+        "psr/http-client": "^1.0",
+        "psr/http-client-implementation": "^1.0",
+        "psr/http-factory": "^1.0",
+        "psr/http-factory-implementation": "^1.0",
+        "psr/http-message": "^1.1 || ^2.0"
+    },
+    "require-dev": {
+        "guzzlehttp/guzzle": "^7.9",
+        "phpstan/phpstan": "^2.0",
+        "phpunit/phpunit": "^12.0"
+    },
+    "autoload": {
+        "psr-4": { "SensCritique\\": "src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "SensCritique\\Tests\\": "tests/" }
+    },
+    "scripts": {
+        "test": "phpunit --testsuite unit",
+        "test:live": "phpunit --testsuite live",
+        "phpstan": "phpstan analyse"
+    },
+    "config": {
+        "allow-plugins": { "php-http/discovery": false },
+        "sort-packages": true
+    }
+}
